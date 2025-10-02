@@ -1,0 +1,10 @@
+{
+  "spec_dir": "tests",
+  "spec_files": ["**/*.spec.ts", "**/*.e2e.spec.ts"],
+  "helpers": [
+    "helpers/setup.ts",
+    "helpers/reporter.ts",
+    "../node_modules/ts-node/register/transpile-only.js"
+  ],
+  "random": false
+}
